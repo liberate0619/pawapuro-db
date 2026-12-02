@@ -1,5 +1,51 @@
 [
   {
+    "id": "590164",
+    "rarity": "SR",
+    "name": "響良牙",
+    "short_name": "良牙",
+    "icon": "images/590164_SR.png",
+    "url": "https://xn--odkm0eg.gamewith.jp/article/show/590164",
+    "role": "レンジャー",
+    "pre_post": "後イベ",
+    "trainings": [
+      "球速",
+      "肩力"
+    ],
+    "types": [
+      "投手",
+      "野手"
+    ],
+    "kindokus": [
+      "逆襲+一発逆転王気迫ヘッドド根性+アームブレイカー強心臓"
+    ],
+    "eval_text": "なし",
+    "category": "pitcher"
+  },
+  {
+    "id": "590162",
+    "rarity": "SR",
+    "name": "早乙女乱馬",
+    "short_name": "乱馬",
+    "icon": "images/590162_SR.png",
+    "url": "https://xn--odkm0eg.gamewith.jp/article/show/590162",
+    "role": "ガード",
+    "pre_post": "前イベ",
+    "trainings": [
+      "コントロール",
+      "打撃"
+    ],
+    "types": [
+      "投手",
+      "野手"
+    ],
+    "kindokus": [
+      "昇り龍+ヒートアップ完全燃焼+形勢逆転カモフラージュ"
+    ],
+    "eval_text": "Aロマン開花投手",
+    "category": "pitcher"
+  },
+  {
     "id": "580358",
     "rarity": "SR",
     "name": "[エース]沢村栄純",
@@ -18,7 +64,7 @@
     "kindokus": [
       "一球入魂強心臓+エースの風格闘魂"
     ],
-    "eval_text": "なし",
+    "eval_text": "Sロマン開花投手",
     "category": "pitcher"
   },
   {
@@ -106,7 +152,7 @@
     "kindokus": [
       "エースキラー+恐怖の満塁男切磋琢磨カオスハーモニー+ミスターゼロ勇猛果敢+ミスターゼロドクターK"
     ],
-    "eval_text": "Sロマン開花投手Aアンドロメダ強化野手",
+    "eval_text": "Sロマン開花投手",
     "category": "pitcher"
   },
   {
@@ -281,7 +327,7 @@
     "kindokus": [
       "大打撃+重戦車逆襲怪童+マインドブレイカー闘魂"
     ],
-    "eval_text": "B+ロマン開花投手B+アンドロメダ強化野手",
+    "eval_text": "B+ロマン開花投手",
     "category": "pitcher"
   },
   {
@@ -304,7 +350,7 @@
     "kindokus": [
       "至高の二塁手+火事場の馬鹿力走力バースト+電光石火鉄人(野手)勝利の星+鉄人(投手)"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "pitcher"
   },
   {
@@ -415,7 +461,7 @@
     "kindokus": [
       "アーチスト+切り込み隊長ホームランフィーバー復活+二刀流ドクターK"
     ],
-    "eval_text": "Aロマン開花投手Aアンドロメダ強化野手",
+    "eval_text": "Aロマン開花投手",
     "category": "pitcher"
   },
   {
@@ -597,7 +643,7 @@
     "kindokus": [
       "左キラー(野手)+恐怖の満塁男気迫ヘッド+恐怖の満塁男大打撃怪童+内無双ハイスピンジャイロ+内無双先手必奪"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "pitcher"
   },
   {
@@ -643,7 +689,7 @@
     "kindokus": [
       "逆襲+切磋琢磨復活+一徹"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "pitcher"
   },
   {
@@ -710,7 +756,7 @@
     "kindokus": [
       "至高の外野手+安打製造機ストライク送球+安打製造機マインドブレイカー+変幻自在"
     ],
-    "eval_text": "Aロマン開花投手B+アンドロメダ強化野手",
+    "eval_text": "Aロマン開花投手",
     "category": "pitcher"
   },
   {
@@ -777,7 +823,7 @@
     "kindokus": [
       "勝負師+精神的支柱火事場の馬鹿力ギアチェンジ+みなぎる活力強心臓"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "pitcher"
   },
   {
@@ -933,7 +979,7 @@
     "kindokus": [
       "昇り龍+ヒートアップメッタ打ち意気揚々+超尻上がりミスターゼロ"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "pitcher"
   },
   {
@@ -956,7 +1002,7 @@
     "kindokus": [
       "心眼+明鏡止水勇猛果敢+エースの風格"
     ],
-    "eval_text": "Aロマン開花投手Aアンドロメダ強化野手",
+    "eval_text": "Aロマン開花投手",
     "category": "pitcher"
   },
   {
@@ -1180,7 +1226,7 @@
     "kindokus": [
       "カリスマ(野手)+切磋琢磨明鏡止水暴食之王+変幻自在怪物球威+変幻自在みなぎる活力"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "pitcher"
   },
   {
@@ -1203,7 +1249,7 @@
     "kindokus": [
       "渾身の決勝打+昇り龍精神的支柱司令塔+ミラクルボイス精神的支柱司令塔+ミラクルボイス精神的支柱不屈の魂+エースの風格精神的支柱"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "pitcher"
   },
   {
@@ -2345,7 +2391,7 @@
     "kindokus": [
       "切磋琢磨精神的支柱球界の頭脳+ミラクルボイス精神的支柱球界の頭脳+ミラクルボイス精神的支柱不屈の魂精神的支柱"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "pitcher"
   },
   {
@@ -7021,6 +7067,162 @@
     "category": "pitcher"
   },
   {
+    "id": "590531",
+    "rarity": "SR",
+    "name": "柳瀬カリカ",
+    "short_name": "柳瀬",
+    "icon": "images/590531_SR.png",
+    "url": "https://xn--odkm0eg.gamewith.jp/article/show/590531",
+    "role": "バウンサー",
+    "pre_post": "前イベ",
+    "trainings": [
+      "守備",
+      "走塁"
+    ],
+    "types": [
+      "野手"
+    ],
+    "kindokus": [
+      "アイコンタクト+つるべ打ちジャストフィット"
+    ],
+    "eval_text": "S古書館野手",
+    "category": "batter"
+  },
+  {
+    "id": "590530",
+    "rarity": "SR",
+    "name": "立野創史",
+    "short_name": "立野",
+    "icon": "images/590530_SR.png",
+    "url": "https://xn--odkm0eg.gamewith.jp/article/show/590530",
+    "role": "スナイパー",
+    "pre_post": "後イベ",
+    "trainings": [
+      "肩力",
+      "守備"
+    ],
+    "types": [
+      "野手"
+    ],
+    "kindokus": [
+      "トリックスター+切り込み隊長みなぎる活力"
+    ],
+    "eval_text": "S古書館野手",
+    "category": "batter"
+  },
+  {
+    "id": "590529",
+    "rarity": "SR",
+    "name": "本谷静人",
+    "short_name": "本谷",
+    "icon": "images/590529_SR.png",
+    "url": "https://xn--odkm0eg.gamewith.jp/article/show/590529",
+    "role": "ガード",
+    "pre_post": "前イベ",
+    "trainings": [
+      "打撃",
+      "筋力"
+    ],
+    "types": [
+      "野手"
+    ],
+    "kindokus": [
+      "孤軍奮闘+帰巣本能形勢逆転"
+    ],
+    "eval_text": "S古書館野手",
+    "category": "batter"
+  },
+  {
+    "id": "590165",
+    "rarity": "SR",
+    "name": "シャンプー",
+    "short_name": "シャンプー",
+    "icon": "images/590165_SR.png",
+    "url": "https://xn--odkm0eg.gamewith.jp/article/show/590165",
+    "role": "バウンサー",
+    "pre_post": "前イベ",
+    "trainings": [
+      "打撃",
+      "メンタル"
+    ],
+    "types": [
+      "野手"
+    ],
+    "kindokus": [
+      "心眼+電光石火牛若丸完全制圧"
+    ],
+    "eval_text": "A古書館野手",
+    "category": "batter"
+  },
+  {
+    "id": "590164",
+    "rarity": "SR",
+    "name": "響良牙",
+    "short_name": "良牙",
+    "icon": "images/590164_SR.png",
+    "url": "https://xn--odkm0eg.gamewith.jp/article/show/590164",
+    "role": "レンジャー",
+    "pre_post": "後イベ",
+    "trainings": [
+      "球速",
+      "肩力"
+    ],
+    "types": [
+      "投手",
+      "野手"
+    ],
+    "kindokus": [
+      "逆襲+一発逆転王気迫ヘッドド根性+アームブレイカー強心臓"
+    ],
+    "eval_text": "A古書館野手",
+    "category": "batter"
+  },
+  {
+    "id": "590163",
+    "rarity": "SR",
+    "name": "天道あかね",
+    "short_name": "あかね",
+    "icon": "images/590163_SR.png",
+    "url": "https://xn--odkm0eg.gamewith.jp/article/show/590163",
+    "role": "ガード",
+    "pre_post": "後イベ",
+    "trainings": [
+      "筋力",
+      "守備"
+    ],
+    "types": [
+      "野手"
+    ],
+    "kindokus": [
+      "守備力バースト+メッタ打ち火事場の馬鹿力至高の三塁手+メッタ打ち火事場の馬鹿力完全制圧"
+    ],
+    "eval_text": "A古書館野手",
+    "category": "batter"
+  },
+  {
+    "id": "590162",
+    "rarity": "SR",
+    "name": "早乙女乱馬",
+    "short_name": "乱馬",
+    "icon": "images/590162_SR.png",
+    "url": "https://xn--odkm0eg.gamewith.jp/article/show/590162",
+    "role": "ガード",
+    "pre_post": "前イベ",
+    "trainings": [
+      "コントロール",
+      "打撃"
+    ],
+    "types": [
+      "投手",
+      "野手"
+    ],
+    "kindokus": [
+      "昇り龍+ヒートアップ完全燃焼+形勢逆転カモフラージュ"
+    ],
+    "eval_text": "Aロマン開花投手B+古書館野手",
+    "category": "batter"
+  },
+  {
     "id": "583227",
     "rarity": "SR",
     "name": "[わんこだよ！]パーちゃん",
@@ -7039,7 +7241,7 @@
     "kindokus": [
       "洗礼の一撃+ブリッツ意気揚々"
     ],
-    "eval_text": "なし",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -7061,7 +7263,7 @@
     "kindokus": [
       "広角砲+読心術大番狂わせ球界の頭脳+読心術大番狂わせ球界の頭脳+読心術大番狂わせ意気揚々"
     ],
-    "eval_text": "なし",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -7083,7 +7285,7 @@
     "kindokus": [
       "至高の外野手+ヒートアップカリスマ(野手)+ヒートアップ大打撃完全制圧"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -7106,7 +7308,7 @@
     "kindokus": [
       "エースキラー+恐怖の満塁男切磋琢磨カオスハーモニー+ミスターゼロ勇猛果敢+ミスターゼロドクターK"
     ],
-    "eval_text": "Sロマン開花投手Aアンドロメダ強化野手",
+    "eval_text": "Sロマン開花投手B+古書館野手",
     "category": "batter"
   },
   {
@@ -7128,7 +7330,7 @@
     "kindokus": [
       "ストライク送球+明鏡止水金剛不屈の魂"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "S古書館野手",
     "category": "batter"
   },
   {
@@ -7172,7 +7374,7 @@
     "kindokus": [
       "内野安打王+精神的支柱牛若丸形勢逆転"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -7194,7 +7396,7 @@
     "kindokus": [
       "安打製造機+渾身の決勝打ハゲタカエースの風格"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -7216,7 +7418,7 @@
     "kindokus": [
       "ミラクルボイス+金剛ストレートキラー+金剛速球プライド"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -7237,7 +7439,7 @@
     "kindokus": [
       "切磋琢磨+代打の神様トリックスター精密機械+カモフラージュ"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -7259,7 +7461,7 @@
     "kindokus": [
       "アーチスト+ホームランフィーバー不屈の魂"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -7276,7 +7478,7 @@
     "kindokus": [
       "祝福+勝負師魔術師原点投球"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -7299,7 +7501,7 @@
     "kindokus": [
       "大打撃+重戦車逆襲怪童+マインドブレイカー闘魂"
     ],
-    "eval_text": "B+ロマン開花投手B+アンドロメダ強化野手",
+    "eval_text": "B+ロマン開花投手",
     "category": "batter"
   },
   {
@@ -7321,7 +7523,7 @@
     "kindokus": [
       "至高の一塁手+一番槍一発逆転王+一番槍メッタ打ち先手必奪"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -7344,7 +7546,7 @@
     "kindokus": [
       "至高の二塁手+火事場の馬鹿力走力バースト+電光石火鉄人(野手)勝利の星+鉄人(投手)"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -7366,7 +7568,7 @@
     "kindokus": [
       "情熱エール+接戦巧者アーチスト闘魂みなぎる活力"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -7389,7 +7591,7 @@
     "kindokus": [
       "アーチスト+切り込み隊長ホームランフィーバー復活+二刀流ドクターK"
     ],
-    "eval_text": "Aロマン開花投手Aアンドロメダ強化野手",
+    "eval_text": "Aロマン開花投手",
     "category": "batter"
   },
   {
@@ -7410,7 +7612,7 @@
     "kindokus": [
       "大番狂わせ+気迫ヘッド意気揚々"
     ],
-    "eval_text": "なし",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -7500,7 +7702,7 @@
     "kindokus": [
       "至高の三塁手+挑発つるべ打ち+挑発トリックスタージャストフィット"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -7588,7 +7790,7 @@
     "kindokus": [
       "ホームランボール+超ラッキーボーイ魔術師ド根性+超尻上がり"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -7632,7 +7834,7 @@
     "kindokus": [
       "左キラー(野手)+恐怖の満塁男気迫ヘッド+恐怖の満塁男大打撃怪童+内無双ハイスピンジャイロ+内無双先手必奪"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -7678,7 +7880,7 @@
     "kindokus": [
       "逆襲+切磋琢磨復活+一徹"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -7766,7 +7968,7 @@
     "kindokus": [
       "至高の外野手+安打製造機ストライク送球+安打製造機マインドブレイカー+変幻自在"
     ],
-    "eval_text": "Aロマン開花投手B+アンドロメダ強化野手",
+    "eval_text": "Aロマン開花投手",
     "category": "batter"
   },
   {
@@ -7877,7 +8079,7 @@
     "kindokus": [
       "勝負師+精神的支柱火事場の馬鹿力ギアチェンジ+みなぎる活力強心臓"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -7922,7 +8124,7 @@
     "kindokus": [
       "情熱エール+祝福金剛闘魂驚異の切れ味"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -7989,7 +8191,7 @@
     "kindokus": [
       "カリスマ(野手)+ホームランフィーバー伝説の引っ張り屋意気揚々"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -8033,7 +8235,7 @@
     "kindokus": [
       "昇り龍+ヒートアップメッタ打ち意気揚々+超尻上がりミスターゼロ"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -8078,7 +8280,7 @@
     "kindokus": [
       "心眼+明鏡止水勇猛果敢+エースの風格"
     ],
-    "eval_text": "Aロマン開花投手Aアンドロメダ強化野手",
+    "eval_text": "Aロマン開花投手B+古書館野手",
     "category": "batter"
   },
   {
@@ -8165,7 +8367,7 @@
     "kindokus": [
       "勝負師+広角砲芸術的流し打ち本塁打厳禁"
     ],
-    "eval_text": "なし",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -8255,7 +8457,7 @@
     "kindokus": [
       "大番狂わせ+帰巣本能ヒートアップ形勢逆転+意気揚々ド根性"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -8346,7 +8548,7 @@
     "kindokus": [
       "読心術+ローリング打法ストーンウォール金縛り必殺火消し人"
     ],
-    "eval_text": "なし",
+    "eval_text": "S古書館野手",
     "category": "batter"
   },
   {
@@ -8390,7 +8592,7 @@
     "kindokus": [
       "至高の三塁手+ストレートキラー牛若丸+ストレートキラーメッタ打ちギアチェンジ"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -8413,7 +8615,7 @@
     "kindokus": [
       "カリスマ(野手)+切磋琢磨明鏡止水暴食之王+変幻自在怪物球威+変幻自在みなぎる活力"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -8436,7 +8638,7 @@
     "kindokus": [
       "渾身の決勝打+昇り龍精神的支柱司令塔+ミラクルボイス精神的支柱司令塔+ミラクルボイス精神的支柱不屈の魂+エースの風格精神的支柱"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -8458,7 +8660,7 @@
     "kindokus": [
       "ハゲタカ+魔術師トリックスター+魔術師気迫ヘッドアームブレイカー変化球プライドミスターゼロ"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -8480,7 +8682,7 @@
     "kindokus": [
       "重戦車+走力バースト大打撃完全制圧"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -8502,7 +8704,7 @@
     "kindokus": [
       "切磋琢磨+昇り龍必殺火消し人"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -8591,7 +8793,7 @@
     "kindokus": [
       "アーチスト+金剛重戦車本塁打厳禁"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -8613,7 +8815,7 @@
     "kindokus": [
       "至高の二塁手+アイコンタクトストライク送球+アイコンタクト走者釘付"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -8658,7 +8860,7 @@
     "kindokus": [
       "低球必打+勝負師二刀流"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -8702,7 +8904,7 @@
     "kindokus": [
       "カリスマ(野手)+芸術的流し打ち孤軍奮闘カリスマ(投手)"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -8724,7 +8926,7 @@
     "kindokus": [
       "ホームランフィーバー+帰巣本能みなぎる活力"
     ],
-    "eval_text": "なし",
+    "eval_text": "B+古書館野手",
     "category": "batter"
   },
   {
@@ -8768,7 +8970,7 @@
     "kindokus": [
       "超ラッキーボーイ+祝福ヒートアップ完全燃焼ド根性"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -8813,7 +9015,7 @@
     "kindokus": [
       "エースキラー+ストライク送球闘魂"
     ],
-    "eval_text": "なし",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -8835,7 +9037,7 @@
     "kindokus": [
       "孤軍奮闘+心眼情熱エール球界の頭脳+ささやき戦術情熱エール球界の頭脳+ささやき戦術情熱エール不屈の魂"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
@@ -8946,7 +9148,7 @@
     "kindokus": [
       "アーチスト+広角砲明鏡止水+精神的支柱二刀流強心臓"
     ],
-    "eval_text": "Aアンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -9011,7 +9213,7 @@
     "kindokus": [
       "至高の外野手+スイープ情熱エール+スイープ火事場の馬鹿力復活"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -10168,7 +10370,7 @@
     "kindokus": [
       "切磋琢磨精神的支柱球界の頭脳+ミラクルボイス精神的支柱球界の頭脳+ミラクルボイス精神的支柱不屈の魂精神的支柱"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -11514,7 +11716,7 @@
     "kindokus": [
       "至高の遊撃手+安打製造機スイープ+安打製造機安打製造機"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "batter"
   },
   {
@@ -17267,7 +17469,7 @@
     "kindokus": [
       "ヒートアップ+昇り龍スイープ+昇り龍完全燃焼+ハイスピンジャイロ怪童+ハイスピンジャイロ"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "gf"
   },
   {
@@ -17286,7 +17488,7 @@
     "kindokus": [
       "内角必打+広角砲内角必打+一球入魂ド根性+強心臓ド根性+クロスキャノン"
     ],
-    "eval_text": "Sアンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "gf"
   },
   {
@@ -17352,7 +17554,7 @@
     "kindokus": [
       "アイコンタクト+切り込み隊長代打の神様+切り込み隊長クロスキャノン+アームブレイカー強心臓+アームブレイカー"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "gf"
   },
   {
@@ -17428,7 +17630,7 @@
     "kindokus": [
       "祝福+エースキラー不屈の魂"
     ],
-    "eval_text": "B+アンドロメダ強化野手",
+    "eval_text": "なし",
     "category": "gf"
   },
   {
