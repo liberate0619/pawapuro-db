@@ -19,7 +19,7 @@
     "kindokus": [
       "逆襲+一発逆転王気迫ヘッドド根性+アームブレイカー強心臓"
     ],
-    "eval_text": "なし",
+    "eval_text": "A古書館野手",
     "category": "pitcher"
   },
   {
@@ -42,7 +42,7 @@
     "kindokus": [
       "昇り龍+ヒートアップ完全燃焼+形勢逆転カモフラージュ"
     ],
-    "eval_text": "Aロマン開花投手",
+    "eval_text": "Aロマン開花投手B+古書館野手",
     "category": "pitcher"
   },
   {
@@ -152,7 +152,7 @@
     "kindokus": [
       "エースキラー+恐怖の満塁男切磋琢磨カオスハーモニー+ミスターゼロ勇猛果敢+ミスターゼロドクターK"
     ],
-    "eval_text": "Sロマン開花投手",
+    "eval_text": "Sロマン開花投手B+古書館野手",
     "category": "pitcher"
   },
   {
@@ -350,7 +350,7 @@
     "kindokus": [
       "至高の二塁手+火事場の馬鹿力走力バースト+電光石火鉄人(野手)勝利の星+鉄人(投手)"
     ],
-    "eval_text": "なし",
+    "eval_text": "B+古書館野手",
     "category": "pitcher"
   },
   {
@@ -823,7 +823,7 @@
     "kindokus": [
       "勝負師+精神的支柱火事場の馬鹿力ギアチェンジ+みなぎる活力強心臓"
     ],
-    "eval_text": "なし",
+    "eval_text": "B+古書館野手",
     "category": "pitcher"
   },
   {
@@ -1002,7 +1002,7 @@
     "kindokus": [
       "心眼+明鏡止水勇猛果敢+エースの風格"
     ],
-    "eval_text": "Aロマン開花投手",
+    "eval_text": "Aロマン開花投手B+古書館野手",
     "category": "pitcher"
   },
   {
@@ -1226,7 +1226,7 @@
     "kindokus": [
       "カリスマ(野手)+切磋琢磨明鏡止水暴食之王+変幻自在怪物球威+変幻自在みなぎる活力"
     ],
-    "eval_text": "なし",
+    "eval_text": "B+古書館野手",
     "category": "pitcher"
   },
   {
@@ -7067,6 +7067,28 @@
     "category": "pitcher"
   },
   {
+    "id": "594716",
+    "rarity": "SR",
+    "name": "[サンタ]神良美砂",
+    "short_name": "[サ]神良",
+    "icon": "images/594716_SR.png",
+    "url": "https://xn--odkm0eg.gamewith.jp/article/show/594716",
+    "role": "ガード",
+    "pre_post": "後イベ",
+    "trainings": [
+      "筋力",
+      "守備"
+    ],
+    "types": [
+      "野手"
+    ],
+    "kindokus": [
+      "ローリング打法+大番狂わせ心眼電光石火超尻上がり闘魂"
+    ],
+    "eval_text": "S古書館野手",
+    "category": "batter"
+  },
+  {
     "id": "590531",
     "rarity": "SR",
     "name": "柳瀬カリカ",
@@ -8548,7 +8570,7 @@
     "kindokus": [
       "読心術+ローリング打法ストーンウォール金縛り必殺火消し人"
     ],
-    "eval_text": "S古書館野手",
+    "eval_text": "A古書館野手",
     "category": "batter"
   },
   {
